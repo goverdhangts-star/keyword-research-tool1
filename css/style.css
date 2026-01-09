@@ -1,0 +1,99 @@
+/* Global Styles */
+:root {
+    --primary-color: #2563eb;
+    --secondary-color: #1e293b;
+    --accent-green: #10b981;
+    --bg-light: #f8fafc;
+    --text-dark: #334155;
+    --border-color: #e2e8f0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-light) !important;
+    color: var(--text-dark);
+}
+
+/* Header */
+header {
+    background: #ffffff;
+    border-bottom: 1px solid var(--border-color);
+}
+
+h1 {
+    letter-spacing: -0.5px;
+    color: var(--secondary-color);
+}
+
+/* Form Styles */
+.form-control:focus, .form-select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.25rem rgba(37, 99, 235, 0.15);
+}
+
+/* Table Styles */
+.table th {
+    font-weight: 600;
+    color: var(--secondary-color);
+    white-space: nowrap;
+    user-select: none;
+}
+
+.table td {
+    color: var(--text-dark);
+    font-size: 0.95rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+/* Volume Badges */
+.volume-badge {
+    font-size: 0.8rem;
+    padding: 0.25em 0.6em;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.vol-very-high { background-color: #fee2e2; color: #991b1b; } /* Red */
+.vol-high { background-color: #ffedd5; color: #9a3412; }      /* Orange */
+.vol-medium { background-color: #fef3c7; color: #92400e; }    /* Yellow */
+.vol-low { background-color: #d1fae5; color: #065f46; }       /* Green */
+.vol-very-low { background-color: #f1f5f9; color: #475569; }  /* Grey */
+
+/* Intent Badges */
+.intent-badge {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 0.35em 0.65em;
+}
+
+/* Sorting Cursor */
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.cursor-pointer:hover {
+    background-color: #f1f5f9;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+#resultsArea {
+    animation: fadeIn 0.4s ease-out;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .table-responsive {
+        border-radius: 8px;
+    }
+    
+    h1 {
+        font-size: 1.75rem;
+    }
+}
